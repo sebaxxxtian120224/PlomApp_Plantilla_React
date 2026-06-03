@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlomApp - Editar Perfil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-fluid host-wrapper">
+        <div class="row min-vh-100">
+            
+            <aside class="col-md-3 col-lg-2 sidebar-nav py-4 px-3">
+                <div class="user-avatar-card d-flex align-items-center mb-4 p-2">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100" alt="Carlos R." class="avatar-img me-3">
+                    <div>
+                        <h6 class="user-name mb-0">Carlos R.</h6>
+                        <span class="user-badge">Técnico Certificado</span>
+                    </div>
+                </div>
+
+                <nav class="nav flex-column gap-1">
+                    <a class="nav-link" href="#"><i class="bi bi-house-door me-3"></i>Inicio</a>
+                    <a class="nav-link" href="#"><i class="bi bi-calendar3 me-3"></i>Agenda</a>
+                    <a class="nav-link" href="#"><i class="bi bi-people me-3"></i>Clientes</a>
+                    <a class="nav-link active" href="#"><i class="bi bi-person me-3"></i>Perfil</a>
+                    <a class="nav-link" href="#"><i class="bi bi-credit-card me-3"></i>Pagos</a>
+                </nav>
+            </aside>
+
+            <main class="col-md-9 col-lg-10 main-content py-5 px-md-5">
+                <header class="content-header mb-5">
+                    <h1 class="page-title mb-2">Editar Perfil y Portafolio</h1>
+                    <p class="page-subtitle text-muted">Actualiza tu información personal y muestra tus mejores trabajos para atraer más clientes.</p>
+                </header>
+
+                <form class="profile-form max-width-form" onsubmit="alert('¡Cambios guardados con éxito!'); return true;">
+                    
+                    <section class="form-section card-style p-4 mb-5">
+                        <h2 class="section-title mb-4"><i class="bi bi-person-lines-fill me-2 text-primary"></i>Información Personal</h2>
+                        
+                        <div class="mb-4">
+                            <label for="inputNombre" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="inputNombre" placeholder="Ej. Carlos Rodríguez" required>
+                            <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="inputContacto" class="form-label">Numero de Teléfono o información de Contacto</label>
+                            <input type="text" class="form-control" id="inputContacto" placeholder="Ej. +57 300 123 4567 o carlos@email.com" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="inputArea" class="form-label">Área de Servicio</label>
+                            <input type="text" class="form-control" id="inputArea" placeholder="Ej. Bogotá (Norte, Chapinero y Teusaquillo)" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="inputDescripcion" class="form-label">Descripción profesional</label>
+                            <textarea class="form-control" id="inputDescripcion" rows="4" placeholder="Cuéntale a tus clientes sobre tus años de experiencia, especialidades y por qué deberían contratarte..." required></textarea>
+                        </div>
+                    </section>
+
+                    <section class="portfolio-section mb-5">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h2 class="section-title mb-0"><i class="bi bi-briefcase me-2 text-primary"></i>Portafolio de Experiencias</h2>
+                            <button type="button" class="btn btn-add-experience"><i class="bi bi-plus-lg me-2"></i>Añadir Experiencia</button>
+                        </div>
+
+                        <div class="row g-4">
+                            <div class="col-sm-6 col-md-4">
+                                <div class="portfolio-card">
+                                    <div class="card-img-wrapper">
+                                        <img src="https://www.desatascosvalma.com/wp-content/uploads/2021/04/reparacion-tuberias-rotura-rota-agua-fuga-profesional.jpg" alt="Reparación de tuberías" class="portfolio-img">
+                                    </div>
+                                    <div class="p-2 mt-2">
+                                        <h4 class="card-item-title mb-1">Reparación de tuberías</h4>
+                                        <p class="card-item-desc text-muted mb-0">Reparación de tuberías en hogares</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-md-4">
+                                <div class="portfolio-card">
+                                    <div class="card-img-wrapper">
+                                        <img src="https://stradaservices.com/wp-content/uploads/2024/11/electrical-services-edited.jpg.webp" alt="Instalación eléctrica" class="portfolio-img">
+                                    </div>
+                                    <div class="p-2 mt-2">
+                                        <h4 class="card-item-title mb-1">Instalación eléctrica</h4>
+                                        <p class="card-item-desc text-muted mb-0">Instalación de sistema eléctrico</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6 col-md-4">
+                                <div class="portfolio-card">
+                                    <div class="card-img-wrapper">
+                                        <img src="https://pypesa.com/contenido/89983b66a_blog_.jpg" alt="Mantenimiento de calentador" class="portfolio-img">
+                                    </div>
+                                    <div class="p-2 mt-2">
+                                        <h4 class="card-item-title mb-1">Mantenimiento de calentador</h4>
+                                        <p class="card-item-desc text-muted mb-0">Mantenimiento preventivo de agua</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="form-actions d-flex gap-3 border-top pt-4">
+                        <button type="submit" class="btn btn-save-primary px-5">Guardar Cambios</button>
+                        <button type="button" class="btn btn-cancel-secondary px-4">Cancelar</button>
+                    </div>
+
+                </form>
+            </main>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
